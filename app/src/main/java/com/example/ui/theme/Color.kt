@@ -1,0 +1,30 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Cyber Dark Holographic Palette (Primary Brand Theme)
+val HanaVoid = Color(0xFF04070F)
+val HanaNavySurface = Color(0xFF090F1E)
+val HanaNavyCard = Color(0xFF0E172B)
+val HanaNavyCardHigh = Color(0xFF15223D)
+val HanaCyan = Color(0xFF00E5FF)
+val HanaCyanDim = Color(0xFF00A3BA)
+val HanaCyanGlow = Color(0xFF66F0FF)
+val HanaRed = Color(0xFFFF2A5F)
+val HanaRedDim = Color(0xFFC21642)
+val HanaRedGlow = Color(0xFFFF7094)
+val HanaGold = Color(0xFFFFD166)
+val HanaEmerald = Color(0xFF00E699)
+val HanaTextPrimary = Color(0xFFE6F7FF)
+val HanaTextMuted = Color(0xFF8AA8C7)
+val HanaOutline = Color(0xFF1E3254)
+
+// Arctic Light Palette (Optional Light Mode in Settings)
+val LightBg = Color(0xFFF1F6FC)
+val LightSurface = Color(0xFFFFFFFF)
+val LightCardHigh = Color(0xFFE3EEF9)
+val LightCyan = Color(0xFF007EA7)
+val LightRed = Color(0xFFD61F4B)
+val LightTextPrimary = Color(0xFF091529)
+val LightTextMuted = Color(0xFF4B6480)
+val LightOutline = Color(0xFFBFD4E8)

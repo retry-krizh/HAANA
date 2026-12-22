@@ -1,0 +1,6 @@
+{
+  "name": "HANA",
+  "description": "A futuristic animated AI companion with bilingual Tamil and English voice conversations, memory, and permission-based phone assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">HANA</string>
+    <string name="notification_listener_label">HANA Authorized Notification Reader</string>
+    <string name="status_online">ONLINE · NEURAL LINK</string>
+    <string name="status_offline">OFFLINE · LOCAL MODE</string>
+    <string name="cd_hana_avatar">HANA animated holographic robotic face</string>
+    <string name="cd_mic_button">Speak to HANA</string>
+    <string name="cd_stop_speaking">Stop HANA voice output</string>
+    <string name="cd_send_message">Send message to HANA</string>
+    <string name="cd_voice_mode">Toggle hands-free voice response mode</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_delete_item">Delete item</string>
+    <string name="msg_hint">Ask HANA in English or தமிழ்…</string>
+    <string name="mic_rationale_title">Microphone Access</string>
+    <string name="mic_rationale_body">HANA uses your microphone only while you tap Speak so she can hear your voice commands in Tamil or English. HANA never records secretly in the background.</string>
+    <string name="notif_rationale_title">Notification Reader Access</string>
+    <string name="notif_rationale_body">This optional Android setting lets HANA read recent notification titles when you explicitly ask. You can turn it off anytime in Android Settings. No notification data leaves your device without your prompt.</string>
+    <string name="sms_confirm_title">Confirm Message Draft</string>
+    <string name="privacy_ai_notice">HANA is your AI companion powered by cloud Gemini via Firebase AI Logic (no API key stored in the app) plus local on-device fallbacks. HANA does not have real human feelings or consciousness.</string>
+</resources>
